@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HBD Sayaaangg</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+</head>
+<body style="background-image: url(https://plus.unsplash.com/premium_photo-1671493286857-f26598c09788?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);" class="flex justify-center h-screen items-center">
+     
+<div class="bg-white border px-10 py-8 border-4 border-gray-300 shadow-lg shadow-pink-300 rounded-xl text-center animate__animated animate__backInDown m-8 w-80" id="kartu">
+    <h1 class="text-3xl">Happy Birthday</h1>
+    <h1 class="text-4xl text-pink-500 font-bold animate__animated animate__pulse animate__infinite">Devian😘</h1>
+    <button class="p-2 bg-pink-600 text-white rounded mt-5 hover:bg-pink-700 transition ease-in w-full animate__animated animate__delay-1s animate__tada" onclick="ubahkartu()">klik dongg!</button>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@3.0.3/tsparticles.confetti.bundle.min.js"></script>
+<script>confetti({
+  particleCount: 100,
+  spread: 70,
+  origin: { y: 0.6 },
+});
+let kartu = document.getElementById('kartu')
+function ubahkartu() {
+    kartu.innerHTML = `<h1 class="font-semibold text-wrap animate__animated animate__zoomIn">
+        Selamat ulang tahun sayaangg.. wahh udah 22 yaaa, Semoga sehat selalu.. Rezekinya lancar..Diberi kebahagiaan yang melimpah dan dimudahkan segala urusannya. Aku bersyukur bisa deket sama kamu yangg, Semoga kita selalu dekat dan apa yang kita rencanakan bisa terwujud amiinn. Happy birthday cantik i love uuu 🎂❤️
+        </h1>
+        <h2 class="mt-4 animate__animated animate__fadeIn">- Dimas Sigit Pangestu -
+        </h2>
+        <button class="p-2 bg-pink-600 text-white rounded mt-6 hover:bg-pink-700 transition ease-in w-full animate__animated animate__delay-1s animate__bounce" onclick="refresh()">Kembali</button>
+        `;
+        }
+        function refresh(){
+            location.reload();
+        }
+</script>
+</body>
+</html>
